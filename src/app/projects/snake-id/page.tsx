@@ -19,7 +19,7 @@ export default function SnakeIdCaseStudy() {
         {/* Navigation Back */}
         <div style={{ marginBottom: "36px" }}>
           <Link
-            href="/#portfolio"
+            href="/projects"
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -41,7 +41,7 @@ export default function SnakeIdCaseStudy() {
         </div>
 
         {/* Header Hero */}
-        <div className="glass-card" style={{ padding: "clamp(30px, 5vw, 60px)", marginBottom: "40px" }}>
+        <div className="glass-card" style={{ padding: "clamp(20px, 4vw, 50px)", marginBottom: "32px" }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginBottom: "16px" }}>
             <span
               style={{
@@ -126,15 +126,15 @@ export default function SnakeIdCaseStudy() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-            gap: "36px",
-            marginBottom: "40px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(20px, 3vw, 36px)",
+            marginBottom: "36px",
           }}
         >
           {/* Main Content Column */}
           <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
             {/* Overview Card */}
-            <div className="glass-card" style={{ padding: "36px" }}>
+            <div className="glass-card" style={{ padding: "clamp(20px, 3.5vw, 36px)" }}>
               <h2
                 style={{
                   fontSize: "1.45rem",
@@ -315,10 +315,10 @@ export default function SnakeIdCaseStudy() {
             Reach out to discuss the computer vision methodology, mobile optimization techniques, or potential research collaboration.
           </p>
           <div style={{ display: "flex", gap: "14px", flexWrap: "wrap", justifyContent: "center" }}>
-            <Link href="/#contact" className="btn btn-primary">
+            <Link href="/contact" className="btn btn-primary">
               Contact Minsadi
             </Link>
-            <Link href="/#portfolio" className="btn btn-secondary">
+            <Link href="/projects" className="btn btn-secondary">
               View Other Projects
             </Link>
           </div>

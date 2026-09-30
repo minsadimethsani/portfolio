@@ -15,8 +15,8 @@ export default function Hero() {
         display: "flex",
         alignItems: "center",
         position: "relative",
-        paddingTop: "120px",
-        paddingBottom: "80px",
+        paddingTop: "clamp(95px, 12vw, 120px)",
+        paddingBottom: "clamp(45px, 8vw, 80px)",
         overflow: "hidden",
       }}
     >
@@ -28,8 +28,8 @@ export default function Hero() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-            gap: "60px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(36px, 5vw, 60px)",
             alignItems: "center",
           }}
         >
@@ -52,12 +52,12 @@ export default function Hero() {
               }}
             >
               <Briefcase size={16} />
-              <span>Intern Software Engineer @ Codezela Technologies</span>
+              <span>Software Engineer @ Codezela Technologies</span>
             </div>
 
             <h1
               style={{
-                fontSize: "clamp(2.5rem, 5vw, 3.8rem)",
+                fontSize: "clamp(2.1rem, 5.5vw, 3.8rem)",
                 fontWeight: 800,
                 lineHeight: 1.1,
                 letterSpacing: "-0.03em",
@@ -65,7 +65,7 @@ export default function Hero() {
                 marginBottom: "16px",
               }}
             >
-              Hi, I&apos;m <span className="gradient-text">{personalInfo.name}</span>
+              Hi, I&apos;m <span className="gradient-text">{personalInfo.heroName}</span>
             </h1>
 
             <h2
@@ -114,6 +114,7 @@ export default function Hero() {
 
             {/* CTAs */}
             <div
+              className="hero-ctas"
               style={{
                 display: "flex",
                 alignItems: "center",
@@ -122,22 +123,22 @@ export default function Hero() {
                 marginBottom: "36px",
               }}
             >
-              <Link href="#portfolio" className="btn btn-primary">
+              <Link href="/projects" className="btn btn-primary">
                 View My Projects
-                <ArrowDown size={18} />
+                <ArrowDown size={18} style={{ transform: "rotate(-90deg)" }} />
               </Link>
-              <Link href="#contact" className="btn btn-secondary">
+              <Link href="/contact" className="btn btn-secondary">
                 Get In Touch
                 <Mail size={18} />
               </Link>
-              <a
-                href="#about"
+              <Link
+                href="/about"
                 className="btn btn-outline"
                 style={{ fontSize: "0.9rem" }}
               >
                 <FileText size={16} />
                 Experience & Education
-              </a>
+              </Link>
             </div>
 
             {/* Social Links */}
@@ -266,8 +267,8 @@ export default function Hero() {
             <div
               style={{
                 position: "absolute",
-                width: "360px",
-                height: "360px",
+                width: "min(340px, 80vw)",
+                height: "min(340px, 80vw)",
                 borderRadius: "50%",
                 background: "var(--gradient-primary)",
                 filter: "blur(60px)",
@@ -281,8 +282,8 @@ export default function Hero() {
               style={{
                 position: "relative",
                 zIndex: 1,
-                width: "320px",
-                height: "320px",
+                width: "min(290px, 72vw)",
+                height: "min(290px, 72vw)",
                 borderRadius: "50%",
                 padding: "8px",
                 background: "linear-gradient(135deg, rgba(6, 182, 212, 0.8), rgba(99, 102, 241, 0.8))",
@@ -300,13 +301,14 @@ export default function Hero() {
                 }}
               >
                 <Image
-                  src="/profile.jpg"
-                  alt={personalInfo.name}
+                  src="/minsadi-profile.jpg"
+                  alt={personalInfo.heroName}
                   fill
                   sizes="320px"
                   priority
                   style={{
                     objectFit: "cover",
+                    objectPosition: "center 18%",
                   }}
                 />
               </div>
@@ -317,10 +319,10 @@ export default function Hero() {
               className="glass-card animate-float"
               style={{
                 position: "absolute",
-                top: "10%",
-                right: "-10px",
+                top: "6%",
+                right: "0px",
                 zIndex: 2,
-                padding: "10px 16px",
+                padding: "8px 14px",
                 display: "flex",
                 alignItems: "center",
                 gap: "10px",
@@ -349,10 +351,10 @@ export default function Hero() {
               className="glass-card"
               style={{
                 position: "absolute",
-                bottom: "10%",
-                left: "-15px",
+                bottom: "6%",
+                left: "0px",
                 zIndex: 2,
-                padding: "10px 16px",
+                padding: "8px 14px",
                 display: "flex",
                 alignItems: "center",
                 gap: "10px",
@@ -374,15 +376,15 @@ export default function Hero() {
         {/* Quick Stats Grid */}
         <div
           style={{
-            marginTop: "80px",
+            marginTop: "clamp(45px, 8vw, 80px)",
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
-            gap: "20px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 140px), 1fr))",
+            gap: "clamp(12px, 2.5vw, 20px)",
           }}
         >
           {[
-            { label: "Industry Experience", val: "Codezela Tech", desc: "Intern Software Engineer" },
-            { label: "Degree & Year", val: "BSc IT (2026)", desc: "Rajarata University" },
+            { label: "Industry Experience", val: "Codezela Tech", desc: "Software Engineer" },
+            { label: "Degree & Education", val: "BSc IT Graduate", desc: "Rajarata University" },
             { label: "Production Projects", val: "5+ Systems", desc: "Next.js, Mobile & AI" },
             { label: "Professional Training", val: "JavaSE & CA", desc: "UCSC & CA Sri Lanka" },
           ].map((stat, i) => (
@@ -390,7 +392,7 @@ export default function Hero() {
               key={i}
               className="glass-card"
               style={{
-                padding: "24px 20px",
+                padding: "clamp(16px, 3vw, 24px) clamp(12px, 2.5vw, 20px)",
                 textAlign: "center",
               }}
             >

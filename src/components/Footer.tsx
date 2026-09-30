@@ -34,7 +34,7 @@ export default function Footer() {
           {/* Brand Info */}
           <div>
             <Link
-              href="#home"
+              href="/"
               style={{
                 textDecoration: "none",
                 fontSize: "1.45rem",
@@ -48,7 +48,7 @@ export default function Footer() {
               <span style={{ color: "var(--accent-cyan)" }}>.</span>
             </Link>
             <p style={{ color: "var(--text-muted)", fontSize: "0.9rem", maxWidth: "400px" }}>
-              Computing Undergraduate passionate about Mobile Engineering, Computer Vision, and Full-Stack Development.
+              Software Engineer passionate about Mobile Engineering, Computer Vision, and Full-Stack Development.
             </p>
           </div>
 

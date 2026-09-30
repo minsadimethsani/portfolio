@@ -4,13 +4,14 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Minsadi Methsani Peiris | Portfolio - Mobile Developer & AI Enthusiast",
+  title: "Minsadi Methsani Peiris | Portfolio - Software Engineer & Applied AI",
   description:
-    "Official portfolio of Minsadi Methsani Peiris, Computing undergraduate at Rajarata University of Sri Lanka specializing in Android, React Native, Deep Learning (CNNs), and Full-Stack Engineering.",
+    "Official portfolio of Minsadi Methsani Peiris, Software Engineer and IT Graduate from Rajarata University of Sri Lanka specializing in Android, React Native, Deep Learning (CNNs), and Full-Stack Engineering.",
   keywords: [
     "Minsadi Methsani",
     "Minsadi Methsani Peiris",
     "Portfolio",
+    "Software Engineer",
     "Android Developer",
     "Java",
     "Kotlin",
@@ -19,7 +20,6 @@ export const metadata: Metadata = {
     "Machine Learning",
     "Rajarata University of Sri Lanka",
     "Sri Lanka",
-    "Software Engineer",
   ],
   authors: [{ name: "Minsadi Methsani Peiris" }],
   creator: "Minsadi Methsani Peiris",
@@ -27,16 +27,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://minsadimethsani.github.io",
-    title: "Minsadi Methsani Peiris | Mobile & AI Portfolio",
+    title: "Minsadi Methsani Peiris | Software Engineer & AI Portfolio",
     description:
-      "Computing undergraduate specializing in Mobile Development, Machine Learning, and Modern Web Engineering.",
+      "Software Engineer & IT Graduate specializing in Mobile Development, Machine Learning, and Modern Web Engineering.",
     siteName: "Minsadi Methsani Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Minsadi Methsani Peiris | Portfolio",
     description:
-      "Computing undergraduate specializing in Mobile Development, Machine Learning, and Modern Web Engineering.",
+      "Software Engineer & IT Graduate specializing in Mobile Development, Machine Learning, and Modern Web Engineering.",
   },
 };
 

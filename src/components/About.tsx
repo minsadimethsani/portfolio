@@ -25,15 +25,15 @@ export default function About() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-            gap: "40px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(24px, 4vw, 40px)",
             alignItems: "start",
           }}
         >
           {/* Left Column: Work Experience & References */}
           <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
             {/* Work Experience Card */}
-            <div className="glass-card" style={{ padding: "32px" }}>
+            <div className="glass-card" style={{ padding: "clamp(20px, 3.5vw, 32px)" }}>
               <h3
                 style={{
                   fontSize: "1.35rem",
@@ -128,7 +128,7 @@ export default function About() {
             </div>
 
             {/* Academic References */}
-            <div className="glass-card" style={{ padding: "32px" }}>
+            <div className="glass-card" style={{ padding: "clamp(20px, 3.5vw, 32px)" }}>
               <h3
                 style={{
                   fontSize: "1.35rem",
@@ -189,7 +189,7 @@ export default function About() {
           {/* Right Column: Education & Governance */}
           <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
             {/* Education Timeline */}
-            <div className="glass-card" style={{ padding: "32px" }}>
+            <div className="glass-card" style={{ padding: "clamp(20px, 3.5vw, 32px)" }}>
               <h3
                 style={{
                   fontSize: "1.35rem",

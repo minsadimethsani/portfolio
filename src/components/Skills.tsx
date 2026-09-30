@@ -189,8 +189,8 @@ export default function Skills() {
               <div
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))",
-                  gap: "18px",
+                  gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 140px), 1fr))",
+                  gap: "clamp(12px, 2.5vw, 18px)",
                 }}
               >
                 {category.skills.map((skill, sIdx) => {
@@ -200,7 +200,7 @@ export default function Skills() {
                       key={sIdx}
                       className="glass-card"
                       style={{
-                        padding: "22px 18px",
+                        padding: "clamp(16px, 3vw, 22px) clamp(12px, 2vw, 18px)",
                         display: "flex",
                         flexDirection: "column",
                         alignItems: "center",

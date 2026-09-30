@@ -112,8 +112,10 @@ body {
 }
 
 .section-wrap {
-  padding: 100px 0;
+  padding: 120px 0 90px;
   position: relative;
+  min-height: calc(100vh - 120px);
+  overflow-x: hidden;
 }
 
 .section-header {
@@ -289,17 +291,64 @@ body {
 }
 
 /* Responsive adjustments */
+@media (max-width: 860px) {
+  .section-wrap {
+    padding: 100px 0 60px;
+  }
+}
+
 @media (max-width: 768px) {
   .section-wrap {
-    padding: 70px 0;
+    padding: 92px 0 50px;
   }
 
   .container {
     padding: 0 16px;
   }
 
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .section-title {
+    font-size: clamp(1.75rem, 5vw, 2.25rem);
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
   .btn {
-    padding: 12px 22px;
+    padding: 11px 22px;
     font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .section-wrap {
+    padding: 85px 0 45px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .section-badge {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .glass-card {
+    border-radius: var(--radius-md);
   }
 }

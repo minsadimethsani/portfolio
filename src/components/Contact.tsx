@@ -47,7 +47,7 @@ export default function Contact() {
             Let&apos;s Build <span className="gradient-text">Together</span>
           </h2>
           <p className="section-subtitle">
-            Whether you have an internship opportunity, a freelance project, or simply want to connect, my inbox is always open.
+            Whether you have a full-time software engineering role, a collaborative project, or simply want to connect, my inbox is always open.
           </p>
         </div>
 
@@ -55,10 +55,10 @@ export default function Contact() {
         <div
           className="glass-card"
           style={{
-            padding: "clamp(30px, 5vw, 60px)",
+            padding: "clamp(20px, 4vw, 50px)",
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-            gap: "50px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(28px, 4vw, 50px)",
             alignItems: "start",
           }}
         >
@@ -82,7 +82,7 @@ export default function Contact() {
                 fontSize: "1rem",
               }}
             >
-              I am actively seeking software engineering internships, collaborative development projects, and research opportunities. Feel free to reach out directly!
+              I am actively seeking software engineering roles, collaborative development projects, and innovative research opportunities. Feel free to reach out directly!
             </p>
 
             {/* Email item with Copy Button */}
@@ -381,7 +381,7 @@ export default function Contact() {
                       background: "var(--bg-tertiary)",
                       border: "1px solid var(--border-color)",
                       color: "var(--text-main)",
-                      fontSize: "0.95rem",
+                      fontSize: "1rem",
                       outline: "none",
                       transition: "var(--transition-fast)",
                     }}
@@ -415,7 +415,7 @@ export default function Contact() {
                       background: "var(--bg-tertiary)",
                       border: "1px solid var(--border-color)",
                       color: "var(--text-main)",
-                      fontSize: "0.95rem",
+                      fontSize: "1rem",
                       outline: "none",
                       transition: "var(--transition-fast)",
                     }}
@@ -439,7 +439,7 @@ export default function Contact() {
                   <input
                     type="text"
                     required
-                    placeholder="Internship / Collaboration / Project Inquiry"
+                    placeholder="Full-time Role / Collaboration / Project Inquiry"
                     value={formState.subject}
                     onChange={(e) => setFormState({ ...formState, subject: e.target.value })}
                     style={{
@@ -449,7 +449,7 @@ export default function Contact() {
                       background: "var(--bg-tertiary)",
                       border: "1px solid var(--border-color)",
                       color: "var(--text-main)",
-                      fontSize: "0.95rem",
+                      fontSize: "1rem",
                       outline: "none",
                       transition: "var(--transition-fast)",
                     }}
@@ -483,7 +483,7 @@ export default function Contact() {
                       background: "var(--bg-tertiary)",
                       border: "1px solid var(--border-color)",
                       color: "var(--text-main)",
-                      fontSize: "0.95rem",
+                      fontSize: "1rem",
                       outline: "none",
                       fontFamily: "inherit",
                       resize: "vertical",

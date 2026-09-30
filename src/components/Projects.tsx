@@ -69,8 +69,8 @@ export default function Projects() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))",
-            gap: "36px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(24px, 3.5vw, 36px)",
           }}
         >
           {filteredProjects.map((project: Project) => (
@@ -88,7 +88,7 @@ export default function Projects() {
                 style={{
                   position: "relative",
                   width: "100%",
-                  height: "230px",
+                  height: "clamp(190px, 25vw, 230px)",
                   overflow: "hidden",
                   background: "var(--bg-tertiary)",
                 }}

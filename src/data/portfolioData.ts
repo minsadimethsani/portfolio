@@ -59,6 +59,7 @@ export interface ServiceItem {
 
 export const personalInfo = {
   name: "Minsadi Methsani Peiris",
+  heroName: "Minsadi Methsani",
   shortName: "Minsadi",
   role: "Full Stack Developer",
   subRole: "Next.js • React • Node.js • Python • Mobile & Applied AI",
@@ -76,7 +77,7 @@ export const personalInfo = {
 
 export const experienceList: ExperienceItem[] = [
   {
-    role: "Intern Software Engineer",
+    role: "Software Engineer",
     company: "Codezela Technologies",
     period: "April 2026 – Present",
     badge: "Current Role",
@@ -92,10 +93,10 @@ export const educationList: EducationItem[] = [
   {
     degree: "BSc. in Information Technology",
     institution: "Rajarata University of Sri Lanka",
-    period: "Sep 2022 – 2026",
-    badge: "Undergraduate",
+    period: "2022 – 2026",
+    badge: "Graduate",
     description:
-      "Relevant coursework includes Software Engineering, Database Systems, Web Development, Machine Learning, and Quality Assurance.",
+      "Graduated with coursework and practical projects spanning Software Engineering, Database Systems, Web Development, Machine Learning, and Quality Assurance.",
   },
   {
     degree: "Certificate in Java Application Development using JavaSE",

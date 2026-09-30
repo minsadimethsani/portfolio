@@ -38,8 +38,8 @@ export default function Services() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-            gap: "30px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(20px, 3vw, 30px)",
           }}
         >
           {servicesList.map((service, index) => (
@@ -47,7 +47,7 @@ export default function Services() {
               key={index}
               className="glass-card"
               style={{
-                padding: "40px 32px",
+                padding: "clamp(24px, 4vw, 40px) clamp(20px, 3.5vw, 32px)",
                 display: "flex",
                 flexDirection: "column",
                 position: "relative",
